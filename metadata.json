@@ -1,0 +1,6 @@
+{
+  "name": "Clinically Faithful Medical Image Report Generation",
+  "description": "Academic research prototype demonstrating retrieval-augmented chest X-ray report generation using simulated BiomedCLIP, FAISS, and LLaVA-Med workflows.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
